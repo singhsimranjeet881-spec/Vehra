@@ -1,0 +1,6 @@
+{
+  "name": "Webwrap",
+  "description": "Convert any website into an installable Progressive Web App and native-ready app bundle with live preview, custom icons, and offline configuration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
